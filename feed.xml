@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>مش في المقرر</title>
+    <link>https://nourhanmatwally.github.io/mesh-fel-moqarrar/</link>
+    <description>كل أسبوع حلقة قصيرة بتشرح فكرة واحدة من مقررات تكنولوجيا التعليم زي ما بتتحط في الفصل والبحث، مش زي ما بتتحفظ للامتحان: المفهوم، والفرق اللي بيتوهنا فيه، وإزاي تستخدمه في نشاط أو في دراسة. لطلاب التخصص، بكالوريوس ودراسات عليا، في أقل من عشر دقايق.</description>
+    <language>ar</language>
+    <itunes:author>نورهان</itunes:author>
+    <itunes:summary>كل أسبوع حلقة قصيرة بتشرح فكرة واحدة من مقررات تكنولوجيا التعليم زي ما بتتحط في الفصل والبحث، مش زي ما بتتحفظ للامتحان: المفهوم، والفرق اللي بيتوهنا فيه، وإزاي تستخدمه في نشاط أو في دراسة. لطلاب التخصص، بكالوريوس ودراسات عليا، في أقل من عشر دقايق.</itunes:summary>
+    <itunes:image href="https://nourhanmatwally.github.io/mesh-fel-moqarrar/cover.png"/>
+    <itunes:category text="Education"/>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:owner>
+      <itunes:name>نورهان</itunes:name>
+      <itunes:email>nourhanmatwally07@gmail.com</itunes:email>
+    </itunes:owner>
+    <item>
+      <title>التعلم التشاركي مش إنك تقسم الطلاب مجموعات</title>
+      <description><![CDATA[التعلم التشاركي بيتلخبط في المقررات مع التعلم التعاوني، ومع مجرد تقسيم الطلاب مجموعات. في الحلقة دي: الفرق الحقيقي بينهم، وتلات أسئلة تفرّق بيهم بين نشاط تشاركي ونشاط تعاوني، وإيه اللي اتغير في بيئة تعلم إلكتروني تشاركية اتعملت مع طلاب أولى إعدادي لما التقييم بقى على منتج واحد للمجموعة.]]></description>
+      <guid isPermaLink="false">mesh-fel-moqarrar-ep1</guid>
+      <pubDate>Sat, 26 Dec 2026 12:30:00 +0200</pubDate>
+      <enclosure url="https://nourhanmatwally.github.io/mesh-fel-moqarrar/audio/ep1.mp3" length="5728740" type="audio/mpeg"/>
+      <itunes:duration>357</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episode>1</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+  </channel>
+</rss>
